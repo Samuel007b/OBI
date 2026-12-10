@@ -1,5 +1,7 @@
-#include <stdio.h>
+// OBI 2022 - Fase 2 - Níveis 2 e Sênior
+// Questão: Subcadeias
 
+#include <stdio.h>
 int main()
 {
     int i=0, a=0, b=0, N=0;

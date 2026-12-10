@@ -1,3 +1,6 @@
+// OBI 2021 - Fase 2 - Níveis Júnior e 1 (Turno B)
+// Questão: Recorde
+
 #include <stdio.h>
 int main()
 {

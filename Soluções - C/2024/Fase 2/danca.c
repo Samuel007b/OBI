@@ -1,3 +1,6 @@
+// OBI 2024 - Fase 2 - Níveis 1 e Sênior
+// Questão: Dança de Formatura
+
 #include <stdio.h>
 int main()
 {

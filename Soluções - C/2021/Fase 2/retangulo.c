@@ -1,3 +1,6 @@
+// OBI 2021 - Fase 2 - Níveis 1, 2 e Sênior (Turno A)
+// Questão: Retângulo
+
 #include <stdio.h>
 int main()
 {

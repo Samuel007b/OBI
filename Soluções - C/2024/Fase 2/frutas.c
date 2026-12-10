@@ -1,5 +1,7 @@
-#include <stdio.h>
+// OBI 2024 - Fase 2 - Nível 2 (Turno B)
+// Questão: Salada de Frutas
 
+#include <stdio.h>
 int main()
 {
     int i, j, R, N, frutas, total, barato;
@@ -16,7 +18,6 @@ int main()
         if(tabela[i][2]<barato)
             barato=tabela[i][2];
     }
-    
     printf("%i", barato);
     return 0;
 }

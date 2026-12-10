@@ -1,3 +1,6 @@
+// OBI 2023 - Fase 2 - Níveis 1 e Sênior (Turno A)
+// Questão: Prefixo
+
 #include <stdio.h>
 int main()
 {

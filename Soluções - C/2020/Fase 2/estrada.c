@@ -1,3 +1,6 @@
+// OBI 2020 - Fase 2 - Níveis 1, 2 e Sênior
+// Questão: Estrada
+
 #include <stdio.h>
 int main()
 {
@@ -11,8 +14,5 @@ int main()
     {
         scanf("%i", &cidades[i]);
     }
-    
-    
-
     return 0;
 }

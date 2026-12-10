@@ -1,3 +1,6 @@
+// OBI 2022 - Fase 2 - Níveis Júnior, 1 e Sênior
+// Questão: Pirâmide
+
 #include <stdio.h>
 int main()
 {

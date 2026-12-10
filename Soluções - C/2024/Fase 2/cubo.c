@@ -1,6 +1,6 @@
-/*
-Código do exercício "Cubo Preto" do Nível 2 - Fase Estadual 2024
-*/
+// OBI 2024 - Fase 2 - Níveis 2 e Sênior
+// Questão: Cubo Preto
+
 #include <stdio.h>
 #include <math.h>
 int main()

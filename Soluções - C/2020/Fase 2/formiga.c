@@ -1,3 +1,6 @@
+// OBI 2020 - Fase 2 - Níveis 1, 2 e Sênior
+// Questão: Dona Formiga
+
 #include <stdio.h>
 int main()
 {

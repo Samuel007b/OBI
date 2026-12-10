@@ -1,5 +1,7 @@
-#include <stdio.h>
+// OBI 2022 - Fase 2 - Níveis 2 e Sênior
+// Questão: Viagem
 
+#include <stdio.h>
 int main()
 {
     int i, j, a, v, n, m, x, y, ilha_atual, fim, melhor;

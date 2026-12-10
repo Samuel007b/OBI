@@ -1,3 +1,6 @@
+// OBI 2022 - Fase 2 - Níveis Júnior e 2
+// Questão: Troféu
+
 #include <stdio.h>
 int main()
 {

@@ -1,3 +1,6 @@
+// OBI 2021 - Fase 2 - Níveis Júnior, 1 e Sênior (Turno A)
+// Questão: Duplas de Tênis
+
 #include <stdio.h>
 int main()
 {

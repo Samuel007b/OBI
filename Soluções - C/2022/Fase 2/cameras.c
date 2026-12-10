@@ -1,3 +1,6 @@
+// OBI 2022 - Fase 2 - Níveis 1 e 2
+// Questão: Câmeras
+
 #include <stdio.h>
 int main()
 {

@@ -1,3 +1,6 @@
+// OBI 2023 - Fase 2 - Níveis Júnior, 1, 2 e Sênior (Turno A)
+// Questão: Grupos de Trabalho
+
 #include <stdio.h>
 int main()
 {

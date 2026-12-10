@@ -1,6 +1,6 @@
-/*
-Código para o exercício "Avenida" do Nível 1 - Fase Estadual 2024
-*/
+// OBI 2024 - Fase 2 - Níveis Júnior e 1
+// Questão: Avenida
+
 #include <stdio.h>
 int main()
 {

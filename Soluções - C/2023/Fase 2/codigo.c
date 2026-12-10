@@ -1,3 +1,6 @@
+// OBI 2023 - Fase 2 - Níveis Júnior e 2 (Turno A)
+// Questão: Código de Compressão
+
 #include <stdio.h>
 int main()
 {

@@ -1,3 +1,6 @@
+// OBI 2023 - Fase 2 - Níveis 1, 2 e Sênior (Turno A)
+// Questão: Intervalo Distinto
+
 #include <stdio.h>
 int main()
 {

@@ -1,3 +1,6 @@
+// OBI 2024 - Fase 2 - Níveis Júnior, 1, 2 e Sênior
+// Questão: Alfabeto Alienígena
+
 #include <stdio.h>
 int main()
 {

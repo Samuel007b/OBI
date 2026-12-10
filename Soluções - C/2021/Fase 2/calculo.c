@@ -1,3 +1,6 @@
+// OBI 2021 - Fase 2 - Níveis 1 e 2 (Turno B)
+// Questão: Cálculo Rápido
+
 #include <stdio.h>
 int main()
 {

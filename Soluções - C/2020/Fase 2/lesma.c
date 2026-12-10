@@ -1,3 +1,6 @@
+// OBI 2020 - Fase 2 - Níveis Júnior e 1
+// Questão: Dona Lesma
+
 #include <stdio.h>
 int main()
 {

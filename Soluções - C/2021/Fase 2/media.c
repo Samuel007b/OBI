@@ -1,3 +1,6 @@
+// OBI 2021 - Fase 2 - Níveis Júnior, 1 e 2 (Turno A)
+// Questão: Média e Mediana
+
 #include <stdio.h>
 int main()
 {

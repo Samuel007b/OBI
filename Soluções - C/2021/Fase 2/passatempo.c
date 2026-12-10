@@ -1,3 +1,6 @@
+// OBI 2021 - Fase 2 - Níveis 2 e Sênior (Turno A)
+// Questão: Passatempo
+
 #include <stdio.h>
 int main()
 {
@@ -22,8 +25,5 @@ int main()
     {
         scanf("%i", &Sy[i]);
     }
-    
-    
-
     return 0;
 }

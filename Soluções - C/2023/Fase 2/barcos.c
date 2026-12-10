@@ -1,3 +1,6 @@
+// OBI 2023 - Fase 2 - Níveis 2 e Sênior (Turno A)
+// Questão: Barcos da Nlogônia
+
 #include <stdio.h>
 int main()
 {
@@ -80,8 +83,5 @@ int main()
         }
         printf("%i", pessoas[i]);
     }
-    
-    
-
     return 0;
 }

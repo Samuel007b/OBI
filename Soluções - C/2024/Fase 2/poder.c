@@ -1,5 +1,7 @@
-#include <stdio.h>
+// OBI 2024 - Fase 2 - Níveis 2 e Sênior
+// Questão: Jogo do Poder
 
+#include <stdio.h>
 int main()
 {
     int i, j, N, M, linhas, colunas, maior;
