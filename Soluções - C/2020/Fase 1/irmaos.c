@@ -4,7 +4,8 @@
 #include <stdio.h>
 int main()
 {
-    
-    
+    int N, M;
+    scanf("%d %d", &N, &M);
+    printf("%d", 2*M-N);
     return 0;
 }
