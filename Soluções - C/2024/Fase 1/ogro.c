@@ -4,7 +4,9 @@
 #include <stdio.h>
 int main()
 {
-    
-    
+    int E, D;
+    scanf("%d %d", &E, &D);
+    if (E>D) printf("%d", E+D);
+    else printf("%d", 2*(D-E));
     return 0;
 }
