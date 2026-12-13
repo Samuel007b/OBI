@@ -4,7 +4,9 @@
 #include <stdio.h>
 int main()
 {
-    
-    
+    int P, O;
+    scanf("%d %d", &P, &O);
+    if(P/2>O/4) printf("%d", O/4);
+    else printf("%d", P/2);
     return 0;
 }
