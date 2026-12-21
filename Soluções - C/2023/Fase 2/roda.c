@@ -4,7 +4,13 @@
 #include <stdio.h>
 int main()
 {
-    
-    
+    int N, I, P;
+    scanf("%d %d %d", &N, &I, &P);
+    P%=N;
+    for(int i=0; i<P; i++){
+        I+=1;
+        if(I==N+1) I=1;
+    }
+    printf("%d", I);
     return 0;
 }

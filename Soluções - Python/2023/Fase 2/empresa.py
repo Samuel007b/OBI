@@ -7,6 +7,7 @@ def calculaInsatisfacao():
         for b in range(len(chefes[a])):
             if funcionarios[chefes[a][b]][1]>funcionarios[a][1]:
                 insatisfeitos+=1
+                break
     return insatisfeitos
 
 N = int(input())
