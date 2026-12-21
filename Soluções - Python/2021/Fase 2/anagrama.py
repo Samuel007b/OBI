@@ -9,11 +9,12 @@ for i in range(len(A)):
 B = input()
 erro = False
 for i in range(len(B)):
-    if B[i] in fraseA:
-        fraseA.pop(fraseA.index(B[i]))
-    else:
-        print('N')
-        erro = True
-        break
+    if B[i]!=" " and B[i]!="." and B[i]!=",":
+        if B[i] in fraseA:
+            fraseA.pop(fraseA.index(B[i]))
+        else:
+            print('N')
+            erro = True
+            break
 if erro==False:
     print('S')
