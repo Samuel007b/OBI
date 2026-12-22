@@ -24,12 +24,10 @@ lucro = 0
 for i in range(C):
     if clientes[i]==1 and len(pre1)>0:
         lucro += min(pre1)
-        obj1.pop(pre1.index(min(pre1)))
         precos.pop(precos.index(min(pre1)))
         pre1.pop(pre1.index(min(pre1)))
     elif clientes[i]==2 and len(pre2)>0:
         lucro += min(pre2)
-        obj2.pop(pre2.index(min(pre2)))
         precos.pop(precos.index(min(pre2)))
         pre2.pop(pre2.index(min(pre2)))
     elif clientes[i]==0 and len(precos)>0:
